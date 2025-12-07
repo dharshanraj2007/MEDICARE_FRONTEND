@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Elderly-Friendly Medical Assistant Design System
+   Vibrant, warm colors with high readability */
+
+@layer base {
+  :root {
+    /* Warm cream background with gradient feel */
+    --background: 45 40% 96%;
+    --foreground: 220 25% 18%;
+
+    /* Clean white cards with subtle warmth */
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 18%;
+
+    /* Vibrant teal primary */
+    --primary: 172 66% 40%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 172 66% 50%;
+
+    /* Warm coral secondary */
+    --secondary: 15 85% 92%;
+    --secondary-foreground: 15 70% 35%;
+
+    /* Muted warm gray */
+    --muted: 40 25% 93%;
+    --muted-foreground: 220 15% 45%;
+
+    /* Soft lavender accent */
+    --accent: 260 70% 94%;
+    --accent-foreground: 260 60% 45%;
+
+    /* Vibrant coral for alerts/destructive */
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Vibrant success green */
+    --success: 152 65% 42%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warm amber warning */
+    --warning: 38 95% 50%;
+    --warning-foreground: 38 95% 18%;
+
+    /* Sky blue info */
+    --info: 200 85% 52%;
+    --info-foreground: 0 0% 100%;
+
+    /* Additional vibrant colors */
+    --coral: 15 80% 60%;
+    --coral-foreground: 0 0% 100%;
+    --violet: 270 70% 60%;
+    --violet-foreground: 0 0% 100%;
+    --mint: 160 50% 50%;
+    --mint-foreground: 0 0% 100%;
+    --sunset: 25 90% 55%;
+    --sunset-foreground: 0 0% 100%;
+
+    --border: 40 25% 85%;
+    --input: 40 25% 90%;
+    --ring: 172 66% 40%;
+
+    /* Large radius for elderly-friendly rounded corners */
+    --radius: 1rem;
+
+    /* Vibrant gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(172 66% 45%), hsl(172 66% 35%));
+    --gradient-coral: linear-gradient(135deg, hsl(15 80% 55%), hsl(0 75% 55%));
+    --gradient-violet: linear-gradient(135deg, hsl(260 70% 65%), hsl(280 70% 55%));
+    --gradient-sunset: linear-gradient(135deg, hsl(38 95% 55%), hsl(15 80% 55%));
+    --gradient-mint: linear-gradient(135deg, hsl(160 55% 50%), hsl(172 66% 40%));
+    --gradient-warm: linear-gradient(135deg, hsl(45 40% 98%), hsl(30 35% 95%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(45 30% 98%));
+    --gradient-hero: linear-gradient(135deg, hsl(172 66% 40%) 0%, hsl(200 85% 52%) 50%, hsl(260 70% 60%) 100%);
+
+    /* Enhanced shadows with color */
+    --shadow-soft: 0 4px 20px -4px hsl(220 25% 18% / 0.08);
+    --shadow-medium: 0 8px 30px -8px hsl(220 25% 18% / 0.12);
+    --shadow-elevated: 0 16px 50px -12px hsl(220 25% 18% / 0.18);
+    --shadow-glow-primary: 0 8px 30px -8px hsl(172 66% 40% / 0.35);
+    --shadow-glow-coral: 0 8px 30px -8px hsl(15 80% 55% / 0.35);
+    --shadow-glow-violet: 0 8px 30px -8px hsl(260 70% 60% / 0.35);
+    --shadow-glow-success: 0 8px 30px -8px hsl(152 65% 42% / 0.35);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 172 66% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 40 25% 93%;
+    --sidebar-accent-foreground: 220 25% 18%;
+    --sidebar-border: 40 25% 85%;
+    --sidebar-ring: 172 66% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-family: 'Nunito', sans-serif;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .elderly-shadow {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .elderly-shadow-md {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .elderly-shadow-lg {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .shadow-glow-primary {
+    box-shadow: var(--shadow-glow-primary);
+  }
+
+  .shadow-glow-coral {
+    box-shadow: var(--shadow-glow-coral);
+  }
+
+  .shadow-glow-violet {
+    box-shadow: var(--shadow-glow-violet);
+  }
+
+  .shadow-glow-success {
+    box-shadow: var(--shadow-glow-success);
+  }
+
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-coral {
+    background: var(--gradient-coral);
+  }
+
+  .gradient-violet {
+    background: var(--gradient-violet);
+  }
+
+  .gradient-sunset {
+    background: var(--gradient-sunset);
+  }
+
+  .gradient-mint {
+    background: var(--gradient-mint);
+  }
+
+  .gradient-warm {
+    background: var(--gradient-warm);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  /* Animated gradient background */
+  .gradient-animated {
+    background: linear-gradient(-45deg, hsl(172 66% 45%), hsl(200 85% 52%), hsl(260 70% 60%), hsl(15 80% 55%));
+    background-size: 400% 400%;
+    animation: gradient-shift 15s ease infinite;
+  }
+
+  @keyframes gradient-shift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  /* Shimmer effect */
+  .shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .shimmer::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, hsl(0 0% 100% / 0.3), transparent);
+    animation: shimmer 2s infinite;
+  }
+
+  @keyframes shimmer {
+    100% { left: 100%; }
+  }
+
+  /* Smooth transitions for all interactive elements */
+  .elderly-transition {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  /* Large touch targets for elderly users */
+  .touch-target {
+    @apply min-h-[60px] min-w-[60px];
+  }
+
+  /* High contrast text */
+  .high-contrast {
+    @apply text-foreground font-semibold;
+  }
+
+  /* Glass effect */
+  .glass {
+    @apply bg-card/80 backdrop-blur-md;
+  }
+
+  /* Decorative blob */
+  .blob {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    animation: blob-morph 8s ease-in-out infinite;
+  }
+
+  @keyframes blob-morph {
+    0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+    50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+  }
+}
